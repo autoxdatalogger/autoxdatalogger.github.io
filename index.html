@@ -453,6 +453,14 @@
             box-shadow: var(--shadow-float);
         }
 
+        #data img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 1.25rem auto 0;
+            border-radius: 10px;
+        }
+
         footer {
             text-align: center;
             color: var(--muted);
@@ -484,7 +492,6 @@
 
     <nav>
         <a href="#features">Features</a>
-        <a href="#getting-started">Getting Started</a>
         <a href="#data">Data Collection</a>
         <a href="#faq">FAQ</a>
     </nav>
@@ -558,8 +565,12 @@
             <p>This app is compatible with any GoPro camera that supports a WiFi connection to the phone. Any GoPro model from 5 to 13. Simply connect the phone to the GoPro's WiFi network and enable GoPro control in the app settings.</p>
 
             <h3>Internal Phone GPS</h3>
-            <p>The internal phone GPS will only transmit data at a rate of 1Hz. To work around this, the app includes a sensor fusion algorithm to interpolate between the slow 1Hz GPS readings using the phone's IMU data to produce a 20hz GPS trace.</p>
+            <p>The internal phone GPS will only transmit data at a rate of 1Hz. To work around this, the app includes a sensor fusion algorithm to interpolate between the slow 1Hz GPS readings using the phone's IMU data to produce a 20hz GPS trace. Below is an example showing a comparison between data collected by a RaceBox Mini in blue and the sensor fusion algorithm in orange.</p>
+
+            <img src="images/rb_v_internal_b.png" alt="RaceBox (blue) vs sensor fusion (orange).">
+
         </section>
+
 
         <section id="video-overlay" class="video-overlay">
             <img src="images/video-overlay.png" alt="Exported autocross video with speed, RPM, and lap timing overlay">
